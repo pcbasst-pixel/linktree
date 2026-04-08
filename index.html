@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OH jimin artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #1a1a2e;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .phone-frame {
+      width: 390px;
+      min-height: 720px;
+      border-radius: 44px;
+      overflow: hidden;
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+      position: relative;
+    }
+
+    .container {
+      width: 100%;
+      min-height: 720px;
+      background: linear-gradient(180deg,
+        #f97068 0%,
+        #f0607a 25%,
+        #e8709e 45%,
+        #dea0be 65%,
+        #f0ddd0 85%,
+        #f5efe8 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 55px 32px 35px;
+    }
+
+    /* Profile */
+    .profile-pic {
+      width: 105px;
+      height: 105px;
+      border-radius: 50%;
+      border: 3.5px solid rgba(255, 255, 255, 0.85);
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+    }
+
+    .profile-pic svg {
+      width: 50px;
+      height: 50px;
+      fill: rgba(200, 100, 90, 0.7);
+    }
+
+    .username {
+      color: #fff;
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 5px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+      letter-spacing: 0.3px;
+    }
+
+    .email {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 12px;
+      margin-bottom: 38px;
+      font-weight: 400;
+    }
+
+    /* Link buttons */
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      width: 100%;
+      padding: 16px 24px;
+      background: rgba(255, 255, 255, 0.95);
+      border: none;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      font-weight: 500;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .link-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+      background: #fff;
+    }
+
+    .link-btn:active {
+      transform: translateY(-1px);
+    }
+
+    .link-btn .icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .link-btn .icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: auto;
+      padding-top: 45px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: rgba(120, 100, 100, 0.5);
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    /* Mobile fullscreen */
+    @media (max-width: 430px) {
+      body {
+        background: linear-gradient(180deg,
+          #f97068 0%,
+          #f0607a 25%,
+          #e8709e 45%,
+          #dea0be 65%,
+          #f0ddd0 85%,
+          #f5efe8 100%);
+      }
+
+      .phone-frame {
+        width: 100%;
+        min-height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .container {
+        min-height: 100vh;
+        padding: 65px 28px 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="container">
+      <!-- Profile -->
+      <div class="profile-pic">
+        <img src="profile.jpeg" alt="profile" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div class="username">OH jimin</div>
+      <div class="email">artist</div>
+      <div class="email" style="margin-top: -4px;">pcbasst@gmail.com</div>
+
+      <!-- Links -->
+      <div class="links">
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@%EC%97%90%EB%B2%A0%EB%B2%B1-p8k" target="_blank" rel="noopener" class="link-btn">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </span>
+          YouTube
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/e.bebeb?igsh=MWd3NTNjbXRkeWFybQ==" target="_blank" rel="noopener" class="link-btn">
+          <span class="icon">
+            <svg viewBox="0 0 24 24">
+              <defs>
+                <radialGradient id="ig" cx="30%" cy="107%" r="150%">
+                  <stop offset="0%" stop-color="#fdf497"/>
+                  <stop offset="5%" stop-color="#fdf497"/>
+                  <stop offset="45%" stop-color="#fd5949"/>
+                  <stop offset="60%" stop-color="#d6249f"/>
+                  <stop offset="90%" stop-color="#285AEB"/>
+                </radialGradient>
+              </defs>
+              <path fill="url(#ig)" d="M12 2.2h3.5c1 0 1.7.2 2.3.4.6.2 1.1.5 1.6 1 .5.5.8 1 1 1.6.2.6.3 1.3.4 2.3 0 1 .1 1.3.1 3.9v.6c0 2.6 0 2.9-.1 3.9 0 1-.2 1.7-.4 2.3-.2.6-.5 1.1-1 1.6s-1 .8-1.6 1c-.6.2-1.3.3-2.3.4-1 0-1.3.1-3.9.1h-.6c-2.6 0-2.9 0-3.9-.1-1 0-1.7-.2-2.3-.4a4.4 4.4 0 0 1-1.6-1c-.5-.5-.8-1-1-1.6-.2-.6-.3-1.3-.4-2.3C1.7 14.9 1.7 14.6 1.7 12v-.6c0-2.6 0-2.9.1-3.9 0-1 .2-1.7.4-2.3.2-.6.5-1.1 1-1.6s1-.8 1.6-1c.6-.2 1.3-.3 2.3-.4C8.1 2.2 8.4 2.2 12 2.2zm0-2C9.3.2 8.9.2 7.9.2c-1 0-1.9.2-2.6.4A6.4 6.4 0 0 0 3 2a6.4 6.4 0 0 0-1.4 2.3c-.3.7-.4 1.6-.4 2.6C1.2 7.9 1.2 8.3 1.2 11v2c0 2.7 0 3.1.1 4.1 0 1 .2 1.9.4 2.6A6.4 6.4 0 0 0 3 22a6.4 6.4 0 0 0 2.3 1.4c.7.3 1.6.4 2.6.4 1 0 1.4.1 4.1.1s3.1 0 4.1-.1c1 0 1.9-.2 2.6-.4A6.4 6.4 0 0 0 21 22a6.4 6.4 0 0 0 1.4-2.3c.3-.7.4-1.6.4-2.6 0-1 .1-1.4.1-4.1s0-3.1-.1-4.1c0-1-.2-1.9-.4-2.6A6.4 6.4 0 0 0 21 4 6.4 6.4 0 0 0 18.7.6c-.7-.3-1.6-.4-2.6-.4C15.1.2 14.7.2 12 .2zm0 5.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.5a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/>
+            </svg>
+          </span>
+          Instagram
+        </a>
+
+        <!-- Naver Blog -->
+        <a href="https://m.blog.naver.com/123qw-12" target="_blank" rel="noopener" class="link-btn">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path fill="#03C75A" d="M16.3 12.8 7.3 1.2H1.2v21.6h6.5V11.2l9 11.6h6.1V1.2h-6.5v11.6z"/></svg>
+          </span>
+          Naver Blog
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">OH jimin artist</div>
+    </div>
+  </div>
+</body>
+</html>
